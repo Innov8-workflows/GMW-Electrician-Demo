@@ -389,6 +389,22 @@ a.rev-sc:hover{transform:translateY(-2px);border-color:var(--card-line-hi)}
 .acc .acc-link{color:#fff}
 .acc-strip{border-bottom:1px solid var(--line)}
 
+.home-ins{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ai-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.ai-lead{color:var(--muted);margin-top:14px;max-width:56ch}
+.ai-list{list-style:none;margin:26px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.ai-list li{padding:20px 16px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.ai-list li:first-child{border-left:0}
+.ai-list b{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1;color:var(--ink)}
+.ai-list span{font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ai-note{color:var(--muted);font-size:.9rem;max-width:56ch}
+.ai-doc{position:relative;display:block;max-width:400px;margin:0 auto;width:100%;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 30px 70px -36px rgba(var(--ink-rgb),.5);transition:transform .25s}
+.ai-doc:hover{transform:translateY(-4px)}
+.ai-doc img{width:100%;height:auto;display:block}
+.ai-open{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:var(--ink);color:#fff;font-family:var(--display);font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+.ai-open svg{width:16px;height:16px}
+@media(max-width:960px){.ai-grid{grid-template-columns:1fr;gap:34px}}
+@media(max-width:520px){.ai-list{grid-template-columns:1fr}.ai-list li{border-left:0;border-top:1px solid var(--line)}.ai-list li:first-child{border-top:0}}
 .about{background:var(--paper)}
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}
 .about-photo{position:relative;aspect-ratio:4/3}
@@ -837,6 +853,26 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   </div>
 </section>
 
+<section class="home-ins pad" id="insurance">
+  <div class="wrap ai-grid">
+    <div>
+      <span class="eyebrow">Insurance</span>
+      <h2 class="h-sec">Insured, With the Letter to Show It</h2>
+      <p class="ai-lead">Our cover is arranged through NAPIT Insurance and underwritten by Hiscox. This is the letter from our broker, so you can check it before we start.</p>
+      <ul class="ai-list">
+        <li><b>£5m</b><span>Public liability</span></li>
+        <li><b>£10m</b><span>Employers' liability</span></li>
+        <li><b>£500k</b><span>Professional liability</span></li>
+      </ul>
+      <p class="ai-note">Cover period 12 December 2025 to 11 December 2026. The policy number is left off this copy. Ask and we will send the full letter.</p>
+    </div>
+    <a class="ai-doc" href="about/#insurance" aria-label="See the insurance letter on our About page">
+      <img src="/GMW-Electrician-Demo/assets/home/insurance-letter.webp" alt="Letter from NAPIT Insurance confirming employers, public and professional liability cover for GMW Electrician with Hiscox" width="1311" height="1854" loading="lazy">
+      <span class="ai-open">See the full letter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+    </a>
+  </div>
+</section>
+
 <section class="about pad" id="about">
   <div class="wrap about-grid">
     <div class="about-photo">
@@ -1126,6 +1162,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
       ".gal-grid > .gal-item",
       ".why-photo", ".why-list > li",
       ".rev-score", ".rev-view", ".rev-ctrls",
+      ".ai-grid > div:first-child", ".ai-doc",
       ".about-photo", ".about-grid > div:last-child",
       ".area-wrap > div:first-child", ".chips", ".map-card",
       ".contact-info", ".form",
