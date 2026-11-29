@@ -389,22 +389,6 @@ a.rev-sc:hover{transform:translateY(-2px);border-color:var(--card-line-hi)}
 .acc .acc-link{color:#fff}
 .acc-strip{border-bottom:1px solid var(--line)}
 
-.home-ins{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ai-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.ai-lead{color:var(--muted);margin-top:14px;max-width:56ch}
-.ai-list{list-style:none;margin:26px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
-.ai-list li{padding:20px 16px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
-.ai-list li:first-child{border-left:0}
-.ai-list b{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1;color:var(--ink)}
-.ai-list span{font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.ai-note{color:var(--muted);font-size:.9rem;max-width:56ch}
-.ai-doc{position:relative;display:block;max-width:400px;margin:0 auto;width:100%;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 30px 70px -36px rgba(var(--ink-rgb),.5);transition:transform .25s}
-.ai-doc:hover{transform:translateY(-4px)}
-.ai-doc img{width:100%;height:auto;display:block}
-.ai-open{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:var(--ink);color:#fff;font-family:var(--display);font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
-.ai-open svg{width:16px;height:16px}
-@media(max-width:960px){.ai-grid{grid-template-columns:1fr;gap:34px}}
-@media(max-width:520px){.ai-list{grid-template-columns:1fr}.ai-list li{border-left:0;border-top:1px solid var(--line)}.ai-list li:first-child{border-top:0}}
 .about{background:var(--paper)}
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}
 .about-photo{position:relative;aspect-ratio:4/3}
@@ -568,7 +552,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .map-base::after{animation:mapPulse 2.4s ease-out infinite!important}
 }
 </style>
-<style>.nav-links a{white-space:nowrap}@media(max-width:1180px){.nav-links{display:none}.burger{display:block}}.mobile-menu{overflow-y:auto;overscroll-behavior:contain}.area-right{isolation:isolate}a.chip{text-decoration:none}.call-pill .num{white-space:nowrap}.call-pill svg{flex:0 0 auto}@media(max-width:400px){.nav-inner{gap:10px}.nav-cta{gap:6px}.call-pill{padding:10px 11px;gap:7px}.burger{padding:4px}}</style>
+<style>.nav-links a{white-space:nowrap}@media(max-width:1200px){.nav-links{display:none}.burger{display:block}}@media(min-width:1201px) and (max-width:1380px){.nav-links{gap:18px}}@media(min-width:1201px) and (max-width:1260px){.nav-links{gap:15px}}.nav-drop{position:relative;display:flex;align-items:center;height:100%}.nav-drop>a{display:inline-flex;align-items:center;gap:5px}.nav-drop>a svg{width:14px;height:14px;transition:transform .2s}.nav-sub{position:absolute;top:calc(100% + 12px);left:-16px;min-width:220px;display:flex;flex-direction:column;gap:2px;padding:8px;background:var(--ink-2);border:1px solid rgba(255,255,255,.12);border-radius:12px;box-shadow:0 24px 50px -20px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease .25s,transform .18s ease .25s,visibility 0s linear .43s;z-index:70}.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-11px;height:11px}.nav-links .nav-sub a{padding:11px 14px;border-radius:8px}.nav-links .nav-sub a:hover{background:rgba(255,255,255,.07);color:#fff}.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{opacity:1;visibility:visible;transform:none;transition-delay:0s}.nav-drop:hover>a svg,.nav-drop:focus-within>a svg{transform:rotate(180deg)}@media(prefers-reduced-motion:reduce) and (min-width:1121px){.nav-sub{transform:none!important;transition:opacity 0s linear .25s,visibility 0s linear .25s!important}.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{transition-delay:0s!important}}.acc-card--cert .acc-badge{padding:10px 0}@media(max-width:680px){.acc-card--cert .acc-badge{padding:4px 0}}@media(min-width:1101px){#accreditations .acc-grid{grid-template-columns:repeat(5,minmax(0,1fr))}#accreditations .acc-card{padding:26px 16px 22px}#accreditations .acc-card h3{font-size:19px}}@media(min-width:681px) and (max-width:1100px){#accreditations .acc-grid{grid-template-columns:repeat(6,minmax(0,1fr));max-width:none}#accreditations .acc-card{grid-column:span 2}#accreditations .acc-card:nth-child(4){grid-column:2 / span 2}}.mobile-menu a.mm-sub{font-size:1rem;color:var(--on-ink-2);padding:10px 0 12px 18px;text-transform:none;letter-spacing:.02em}.mobile-menu{overflow-y:auto;overscroll-behavior:contain}.area-right{isolation:isolate}a.chip{text-decoration:none}.call-pill .num{white-space:nowrap}.call-pill svg{flex:0 0 auto}@media(max-width:400px){.nav-inner{gap:10px}.nav-cta{gap:6px}.call-pill{padding:10px 11px;gap:7px}.burger{padding:4px}}</style>
 <link rel="canonical" href="https://innov8-workflows.github.io/GMW-Electrician-Demo/">
 <meta name="robots" content="noindex, nofollow">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://innov8-workflows.github.io/GMW-Electrician-Demo/#website","url":"https://innov8-workflows.github.io/GMW-Electrician-Demo/","name":"GMW Electrician","publisher":{"@id":"https://innov8-workflows.github.io/GMW-Electrician-Demo/#business"}},{"@type":"Electrician","@id":"https://innov8-workflows.github.io/GMW-Electrician-Demo/#business","name":"GMW Electrician","url":"https://innov8-workflows.github.io/GMW-Electrician-Demo/","telephone":"07576485671","email":"info@gmwelectrician.com","image":"https://innov8-workflows.github.io/GMW-Electrician-Demo/assets/logo.webp","logo":"https://innov8-workflows.github.io/GMW-Electrician-Demo/assets/logo.webp","founder":{"@type":"Person","name":"Gary Worman"},"foundingDate":"2010","numberOfEmployees":{"@type":"QuantitativeValue","value":2},"address":{"@type":"PostalAddress","addressLocality":"Norwich","addressRegion":"Norfolk","postalCode":"NR5","addressCountry":"GB"},"areaServed":[{"@type":"City","name":"Norwich"},{"@type":"City","name":"Wymondham"},{"@type":"City","name":"Dereham"},{"@type":"City","name":"Fakenham"},{"@type":"City","name":"King's Lynn"}],"sameAs":["https://www.google.com/maps?cid=2122019927377035940","https://www.facebook.com/profile.php?id=61558580864311","https://www.instagram.com/gmwelectrician/"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","telephone":"07576485671","email":"info@gmwelectrician.com","areaServed":"GB","availableLanguage":"English"}]},{"@type":"WebPage","@id":"https://innov8-workflows.github.io/GMW-Electrician-Demo/#page","url":"https://innov8-workflows.github.io/GMW-Electrician-Demo/","name":"GMW Electrician | Electricians in Norwich and Norfolk","description":"Electrical work across Norwich and Norfolk: consumer units, rewires, lighting, EV charge points, commercial work and air conditioning. Free quotes.","isPartOf":{"@id":"https://innov8-workflows.github.io/GMW-Electrician-Demo/#website"},"about":{"@id":"https://innov8-workflows.github.io/GMW-Electrician-Demo/#business"}}]}</script>
@@ -584,7 +568,13 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
       <a href="services/">Services</a>
       <a href="our-work/">Our Work</a>
       <a href="testimonials/">Reviews</a>
-      <a href="about/">About</a>
+      <div class="nav-drop">
+        <a href="about/">About <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <div class="nav-sub">
+          <a href="about/">About Us</a>
+          <a href="accreditations/">Accreditations</a>
+        </div>
+      </div>
       <a href="areas-we-cover/">Areas We Cover</a>
       <a href="faqs/">FAQs</a>
       <a href="contact/">Contact</a>
@@ -605,6 +595,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   <a href="our-work/">Our Work</a>
   <a href="testimonials/">Reviews</a>
   <a href="about/">About</a>
+  <a class="mm-sub" href="accreditations/">Accreditations</a>
   <a href="areas-we-cover/">Areas We Cover</a>
   <a href="faqs/">FAQs</a>
   <a href="contact/">Contact</a>
@@ -654,6 +645,17 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
       <div><div class="t-main">Rated 5.0 on Google</div><div class="t-sub">From 7 reviews</div></div>
     </div>
+  </div>
+</section>
+
+<section class="acc-strip s-tint" aria-label="Accreditations">
+  <div class="wrap">
+    <span class="acc-strip-label">Registered, qualified and insured</span>
+    <a href="accreditations/#napit"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-napit.webp" alt="" width="52" height="52">NAPIT registered</a>
+    <a href="accreditations/#ohme"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-ohme.webp" alt="" width="52" height="52">Ohme Approved installer</a>
+    <a href="accreditations/#ozev"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-ozev.webp" alt="" width="52" height="52">OZEV approved installer</a>
+    <a href="accreditations/#qualifications"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-city-guilds.webp" alt="" width="52" height="52">City and Guilds qualified</a>
+    <a href="accreditations/#insurance"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-insurance.webp" alt="" width="52" height="52">Insured to £5m public liability</a>
   </div>
 </section>
 
@@ -855,23 +857,106 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   </div>
 </section>
 
-<section class="home-ins pad" id="insurance">
-  <div class="wrap ai-grid">
-    <div>
-      <span class="eyebrow">Insurance</span>
-      <h2 class="h-sec">Insured, With the Letter to Show It</h2>
-      <p class="ai-lead">Our cover is arranged through NAPIT Insurance and underwritten by Hiscox. This is the letter from our broker, so you can check it before we start.</p>
-      <ul class="ai-list">
-        <li><b>£5m</b><span>Public liability</span></li>
-        <li><b>£10m</b><span>Employers' liability</span></li>
-        <li><b>£500k</b><span>Professional liability</span></li>
-      </ul>
-      <p class="ai-note">Cover period 12 December 2025 to 11 December 2026. The policy number is left off this copy. Ask and we will send the full letter.</p>
+<style>
+.acc{position:relative;overflow:hidden;isolation:isolate}
+.acc-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
+.acc-scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(var(--ink-rgb),.80) 0%,rgba(var(--ink-rgb),.70) 50%,rgba(var(--ink-rgb),.90) 100%)}
+.acc-photo .acc-card{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.acc-grid{display:grid;gap:16px;margin:38px auto 0;grid-template-columns:repeat(4,minmax(0,1fr))}
+.acc-n1{grid-template-columns:minmax(0,340px);justify-content:center}
+.acc-n2{grid-template-columns:repeat(2,minmax(0,340px));justify-content:center}
+.acc-n3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1040px}
+@media(max-width:1024px){.acc-n3,.acc-n4{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}}
+.acc-card{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--card);border:1px solid var(--card-line);border-radius:var(--r-lg);padding:30px 22px 24px;box-shadow:var(--sh);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.acc-card:hover{transform:translateY(-4px);border-color:var(--card-line-hi);box-shadow:var(--sh-lg)}
+.acc-card--award{border-color:rgba(var(--brand-rgb),.5);background-image:linear-gradient(180deg,rgba(var(--brand-rgb),.10),rgba(var(--brand-rgb),.02))}
+.acc-badge{width:112px;height:112px;object-fit:contain;margin-bottom:16px}
+.acc-award-logo{width:190px;height:112px;object-fit:contain;margin-bottom:16px}
+.acc-card h3{font-family:var(--font-display);font-size:21px;color:var(--fg);margin-bottom:6px;text-wrap:balance}
+.acc-stat{font-family:var(--font-display);font-weight:700;font-size:14.5px;color:var(--accent);margin-bottom:10px}
+.acc-card p{font-size:14.5px;line-height:1.6;color:var(--fg-muted);margin-bottom:16px;flex:1}
+.acc-link{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-display);font-weight:700;font-size:14px;color:var(--fg);border-bottom:1px solid var(--card-line-hi);padding-bottom:2px}
+.acc-link .icon{width:15px;height:15px}
+
+.acc-strip{padding-block:26px}
+.acc-strip .wrap{display:flex;align-items:center;justify-content:center;gap:16px 40px;flex-wrap:wrap}
+.acc-strip-label{font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted)}
+.acc-strip a{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--fg);transition:transform .2s ease}
+.acc-strip a:hover{transform:translateY(-2px)}
+.acc-strip img{width:52px;height:52px;object-fit:contain}
+.foot-accred .fa-badge.fa-cert{width:auto;border-radius:10px;padding:5px 8px}.foot-accred .fa-badge.fa-cert img{width:auto;height:42px}
+
+.hero-award{display:inline-flex;align-items:center;gap:9px;align-self:center;margin-bottom:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);color:#fff;font-family:var(--font-display);font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:999px;transition:background .2s ease}
+.hero-award:hover{background:rgba(255,255,255,.18)}
+.hero-award i{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+
+.foot-accred{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding:22px 0;margin-top:8px}
+.foot-accred-label{font-family:var(--font-display);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-ink-muted);margin-right:8px}
+.foot-accred a{transition:transform .2s ease}
+.foot-accred a:hover{transform:translateY(-2px)}
+.foot-accred .fa-badge{width:52px;height:52px;border-radius:50%;background:#fff;padding:5px;display:grid;place-items:center}
+.foot-accred .fa-badge img{width:100%;height:100%;object-fit:contain}
+.foot-accred .fa-award img{height:44px;width:auto;display:block}
+@media(max-width:680px){
+  .acc-grid[class]{margin-top:26px;gap:10px;grid-template-columns:1fr;max-width:none}
+  .acc-card{display:grid;grid-template-columns:68px 1fr;column-gap:14px;align-items:start;text-align:left;padding:18px 16px}
+  .acc-card>*{grid-column:2}
+  .acc-badge,.acc-award-logo{grid-column:1;grid-row:1 / span 4;width:68px;height:68px;margin:0}
+  .acc-card h3{font-size:18px;margin-bottom:2px}
+  .acc-stat{margin-bottom:6px}
+  .acc-card p{font-size:13.6px;margin-bottom:10px}
+  .acc-strip .wrap{gap:12px 22px}
+  .acc-strip-label{flex-basis:100%;text-align:center}
+  .acc-strip img{width:44px;height:44px}
+  .hero-award{font-size:10px;letter-spacing:.1em;padding:7px 13px}
+}
+</style>
+<section class="sec acc s-dark acc-photo" id="accreditations">
+  <div class="acc-bg" style="background-image:url('/GMW-Electrician-Demo/assets/home/commercial-electrical-distribution-board-strip-1.webp')" role="img" aria-label="A distribution board and strip lighting in a warehouse office"></div>
+  <div class="acc-scrim"></div>
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Accreditations</span>
+      <h2 class="title">Registered, Approved and Insured</h2>
+      <p class="lede">Each card opens our accreditations page, where you can see the details and our insurance letter.</p>
     </div>
-    <a class="ai-doc" href="about/#insurance" aria-label="See the insurance letter on our About page">
-      <img src="/GMW-Electrician-Demo/assets/home/insurance-letter.webp" alt="Letter from NAPIT Insurance confirming employers, public and professional liability cover for GMW Electrician with Hiscox" width="1311" height="1854" loading="lazy">
-      <span class="ai-open">See the full letter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-    </a>
+    <div class="acc-grid acc-n4 rv">
+      <a class="acc-card acc-card--cert" href="accreditations/#napit">
+        <img class="acc-badge" loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-napit.webp" alt="NAPIT logo" width="112" height="112">
+        <h3>NAPIT</h3>
+        <div class="acc-stat">Registered</div>
+        <p>We are NAPIT registered.</p>
+        <span class="acc-link">See our accreditations <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="acc-card acc-card--cert" href="accreditations/#ohme">
+        <img class="acc-badge" loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-ohme.webp" alt="Ohme logo" width="112" height="112">
+        <h3>Ohme</h3>
+        <div class="acc-stat">Approved installer</div>
+        <p>We are an Ohme Approved installer for home EV charge points.</p>
+        <span class="acc-link">See our accreditations <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="acc-card acc-card--cert" href="accreditations/#ozev">
+        <img class="acc-badge" loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-ozev.webp" alt="OZEV logo" width="112" height="112">
+        <h3>OZEV</h3>
+        <div class="acc-stat">Approved installer</div>
+        <p>We are an OZEV approved installer.</p>
+        <span class="acc-link">See our accreditations <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="acc-card acc-card--cert" href="accreditations/#qualifications">
+        <img class="acc-badge" loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-city-guilds.webp" alt="City and Guilds logo" width="112" height="112">
+        <h3>City and Guilds</h3>
+        <div class="acc-stat">Four qualifications</div>
+        <p>2391 inspection and testing, 2921-34, 2922-34 Solar Photovoltaic systems and 2923-34 Battery storage.</p>
+        <span class="acc-link">See our qualifications <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="acc-card acc-card--cert" href="accreditations/#insurance">
+        <img class="acc-badge" loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-insurance.webp" alt="Insurance logo" width="112" height="112">
+        <h3>Insurance</h3>
+        <div class="acc-stat">£5m public liability</div>
+        <p>Public, employers' and professional liability cover with Hiscox, arranged through NAPIT Insurance.</p>
+        <span class="acc-link">See our insurance letter <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -1097,6 +1182,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
           <li><a href="our-work/">Our Work</a></li>
           <li><a href="testimonials/">Reviews</a></li>
           <li><a href="about/">About Us</a></li>
+          <li><a href="accreditations/">Accreditations</a></li>
           <li><a href="areas-we-cover/">Areas We Cover</a></li>
           <li><a href="faqs/">FAQs</a></li>
           <li><a href="contact/">Get a Quote</a></li>
@@ -1112,7 +1198,10 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
         </ul>
       </div>
     </div>
-
+    <div class="foot-accred">
+      <span class="foot-accred-label">Accreditations</span>
+      <a class="fa-badge fa-cert" href="accreditations/#napit" aria-label="GMW Electrician, NAPIT certificate"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-napit.webp" alt="" width="42" height="42"></a><a class="fa-badge fa-cert" href="accreditations/#ohme" aria-label="GMW Electrician, Ohme certificate"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-ohme.webp" alt="" width="42" height="42"></a><a class="fa-badge fa-cert" href="accreditations/#ozev" aria-label="GMW Electrician, OZEV certificate"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-ozev.webp" alt="" width="42" height="42"></a><a class="fa-badge fa-cert" href="accreditations/#qualifications" aria-label="GMW Electrician, City and Guilds certificate"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-city-guilds.webp" alt="" width="42" height="42"></a><a class="fa-badge fa-cert" href="accreditations/#insurance" aria-label="GMW Electrician, Insurance certificate"><img loading="lazy" src="/GMW-Electrician-Demo/assets/home/badge-insurance.webp" alt="" width="42" height="42"></a>
+    </div>
     <div class="foot-bottom">
       <span>© <span id="yr">2026</span> GMW Electrician. All rights reserved.</span>
       <span>Website by <a class="credit" href="https://innov8workflows.co.uk/" target="_blank" rel="noopener">Innov8 Workflows</a></span>
@@ -1164,7 +1253,6 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
       ".gal-grid > .gal-item",
       ".why-photo", ".why-list > li",
       ".rev-score", ".rev-view", ".rev-ctrls",
-      ".ai-grid > div:first-child", ".ai-doc",
       ".about-photo", ".about-grid > div:last-child",
       ".area-wrap > div:first-child", ".chips", ".map-card",
       ".contact-info", ".form",
