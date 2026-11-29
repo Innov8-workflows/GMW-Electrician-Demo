@@ -10,3 +10,5 @@
 !og-gmw.jpg
 !_site/
 !_site/**
+!media/
+!media/*.mp4
