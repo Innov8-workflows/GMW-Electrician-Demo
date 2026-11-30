@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var LEAD_URL = '';
+  var LEAD_URL = 'https://script.google.com/macros/s/AKfycbyHm_HOHoZUqFmZ80SJMzrX_XT2J_3alRykdflyqh0wKnYb2-6SfUkdZZJly_5FSxuu/exec';
   if (LEAD_URL.indexOf('https://script.google.com/macros/s/') !== 0) return;
 
   
