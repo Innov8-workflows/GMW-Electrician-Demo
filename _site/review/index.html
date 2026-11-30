@@ -33,7 +33,10 @@
 html{-webkit-text-size-adjust:100%}
 body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);line-height:1.6;background:var(--ink);min-height:100svh;display:flex;align-items:center;justify-content:center;padding:32px 16px}
 .card{width:100%;max-width:560px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px -20px rgba(0,0,0,.6),0 4px 12px rgba(0,0,0,.2)}
-.card-head{position:relative;padding:44px 28px 28px;text-align:center;color:#fff;overflow:hidden;background:linear-gradient(180deg,rgba(var(--ink-rgb),.55) 0%,rgba(var(--ink-rgb),.5) 45%,rgba(var(--ink-rgb),.86) 80%,rgba(var(--ink-rgb),.97) 100%),var(--ink) url('/GMW-Electrician-Demo/assets/lighting-living-room-lit-1.webp') center 55%/cover}
+.card-head{position:relative;padding:44px 28px 28px;text-align:center;color:#fff;overflow:hidden;background:var(--ink)}
+.head-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.card-head::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(var(--ink-rgb),.5) 0%,rgba(var(--ink-rgb),.45) 45%,rgba(var(--ink-rgb),.84) 80%,rgba(var(--ink-rgb),.97) 100%)}
+.logo-badge,.biz-tag{position:relative;z-index:2}
 .logo-badge{display:block;margin:0 auto 14px;width:min(250px,66%);filter:drop-shadow(0 10px 24px rgba(0,0,0,.55))}
 .logo-badge img{width:100%;height:auto;display:block}
 .biz-tag{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.55)}
@@ -70,6 +73,7 @@ h1{font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:upp
 <body>
 <main class="card">
   <header class="card-head">
+    <video class="head-bg" autoplay muted loop playsinline preload="auto" poster="/GMW-Electrician-Demo/assets/review-hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="/GMW-Electrician-Demo/media/review-hero.mp4" type="video/mp4"></video>
     <span class="logo-badge"><img src="/GMW-Electrician-Demo/assets/logo.webp" alt="GMW Electrician" width="800" height="403"></span>
     <p class="biz-tag">Electricians &middot; Norwich and Norfolk</p>
   </header>
