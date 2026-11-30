@@ -1,4 +1,5 @@
 .area-svc-grid{grid-template-columns:repeat(3,1fr);margin-top:26px}
+.area-photos{max-width:1000px}
 .area-sec{background:var(--paper)}
 .area-sec.area-tint{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .area-sec .h-sec{color:var(--ink)}
